@@ -1,0 +1,17 @@
+# Konfigurasi dan kredensial lokal
+web/config.local.php
+.env
+*.pem
+*.key
+
+# Backup dan dump (bisa memuat data)
+backup_*.sql
+roles_*.sql
+*.dump
+
+# Berkas sistem dan editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
