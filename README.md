@@ -8,7 +8,9 @@ pengeluaran harian, mengelola dompet, dan membandingkan pengeluaran dengan angga
 trigger peringatan, transaksi basis data, indeks, pengaturan hak akses, row-level security, serta backup dan recovery.
 Sebuah antarmuka web sederhana (opsional) disediakan untuk keperluan demonstrasi.
 
-> Penulis: _[isi nama]_ · NIM: _[isi NIM]_ · Seluruh data pada repositori ini adalah **data buatan**.
+> Nama: Ignasius Dhimas Panji Utomo
+> NIM: 24.K1.0030
+> Seluruh data pada repositori ini adalah **data buatan**.
 
 ## Daftar isi
 1. [Masalah yang diselesaikan](#1-masalah-yang-diselesaikan)
